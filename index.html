@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asador Burgers | Hamburguesas al Carbón, Alitas y Dogos a Domicilio</title>
+    <meta name="description" content="Hamburguesas 100% al carbón, alitas búfalo y BBQ, dogos y especialidades de la casa. Pide por WhatsApp con servicio a domicilio 24 horas. ¡Promociones todos los días!">
+    <meta name="keywords" content="hamburguesas al carbón, alitas búfalo, alitas bbq, dogos, hamburguesas a domicilio, asador burgers, hamburguesas gigantes, comida a domicilio">
+    <meta name="author" content="Asador Burgers">
+    <meta property="og:title" content="Asador Burgers | Hamburguesas al Carbón y Alitas a Domicilio">
+    <meta property="og:description" content="Carne 100% al carbón, alitas, dogos y especialidades de la casa. Ordena por WhatsApp, servicio a domicilio las 24 horas.">
+    <meta property="og:image" content="img/hero-burgers.jpeg">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#FF6A00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23FF6A00' d='M16 2c1 4-3 5-3 9 0 2 1 3 3 3s3-1 3-3c2 2 3 5 3 8 0 6-4 11-9 11S4 25 4 19c0-4 2-7 4-9 0 3 2 4 3 3-1-3-1-7 1-9 1 3 3 3 4-2z'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" role="status" aria-label="Cargando">
+    <div class="loader-inner">
+        <div class="brand-mark brand-mark-loader">
+            <svg viewBox="0 0 32 32" class="brand-flame" aria-hidden="true"><defs><linearGradient id="flameGradLoader" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#FF3D00"/><stop offset="55%" stop-color="#FF8A00"/><stop offset="100%" stop-color="#FFD23F"/></linearGradient></defs><path fill="url(#flameGradLoader)" d="M16 2c1 4-3 5-3 9 0 2 1 3 3 3s3-1 3-3c2 2 3 5 3 8 0 6-4 11-9 11S4 25 4 19c0-4 2-7 4-9 0 3 2 4 3 3-1-3-1-7 1-9 1 3 3 3 4-2z"/></svg>
+            <span class="brand-word">ASADOR <em>BURGERS</em></span>
+        </div>
+        <div class="loader-spinner"></div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<header id="navbar">
+    <div class="nav-wrap">
+        <a href="#hero" class="nav-brand" aria-label="Inicio">
+            <svg viewBox="0 0 32 32" class="nav-logo-img" aria-hidden="true"><defs><linearGradient id="flameGradNav" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#FF3D00"/><stop offset="55%" stop-color="#FF8A00"/><stop offset="100%" stop-color="#FFD23F"/></linearGradient></defs><path fill="url(#flameGradNav)" d="M16 2c1 4-3 5-3 9 0 2 1 3 3 3s3-1 3-3c2 2 3 5 3 8 0 6-4 11-9 11S4 25 4 19c0-4 2-7 4-9 0 3 2 4 3 3-1-3-1-7 1-9 1 3 3 3 4-2z"/></svg>
+            <span class="nav-logo-text">ASADOR <em>BURGERS</em></span>
+        </a>
+        <nav class="nav-links" aria-label="Principal">
+            <a href="#colecciones">Menú</a>
+            <a href="#promociones">Promos</a>
+            <a href="#especialidades">Especialidades</a>
+            <a href="#testimonios">Reseñas</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="https://wa.me/523310069192" target="_blank" rel="noopener" class="btn-nav-wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                WhatsApp
+            </a>
+            <a href="https://wa.me/523310069192?text=Hola%20Asador%20Burgers%2C%20quiero%20ver%20el%20men%C3%BA%20%F0%9F%94%A5" target="_blank" rel="noopener" class="btn-nav-primary">Ordenar Ahora</a>
+        </div>
+        <button class="nav-burger" id="nav-burger" aria-label="Menú" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="nav-mobile" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <div class="nm-header">
+        <div class="brand-mark brand-mark-mobile">
+            <svg viewBox="0 0 32 32" class="brand-flame" aria-hidden="true"><defs><linearGradient id="flameGradMobile" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#FF3D00"/><stop offset="55%" stop-color="#FF8A00"/><stop offset="100%" stop-color="#FFD23F"/></linearGradient></defs><path fill="url(#flameGradMobile)" d="M16 2c1 4-3 5-3 9 0 2 1 3 3 3s3-1 3-3c2 2 3 5 3 8 0 6-4 11-9 11S4 25 4 19c0-4 2-7 4-9 0 3 2 4 3 3-1-3-1-7 1-9 1 3 3 3 4-2z"/></svg>
+            <span class="brand-word">ASADOR <em>BURGERS</em></span>
+        </div>
+        <button id="nav-close" aria-label="Cerrar menú">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+    </div>
+    <nav class="nm-nav">
+        <a href="#colecciones" class="nm-link">
+            <span class="nm-num">01</span>
+            <span class="nm-text">Menú</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#promociones" class="nm-link">
+            <span class="nm-num">02</span>
+            <span class="nm-text">Promos</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#especialidades" class="nm-link">
+            <span class="nm-num">03</span>
+            <span class="nm-text">Especialidades</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#testimonios" class="nm-link">
+            <span class="nm-num">04</span>
+            <span class="nm-text">Reseñas</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contacto" class="nm-link">
+            <span class="nm-num">05</span>
+            <span class="nm-text">Contacto</span>
+            <svg class="nm-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+    </nav>
+    <div class="nm-footer">
+        <a href="https://wa.me/523310069192?text=Hola%20Asador%20Burgers%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" rel="noopener" class="nm-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Escríbenos por WhatsApp
+        </a>
+    </div>
+</div>
+
+<main>
+
+<!-- ═══════ HERO ═══════ -->
+<section id="hero">
+    <div class="hero-bg"></div>
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-wrap">
+        <div class="hero-content">
+            <div class="h-anim" style="--d:.3s">
+                <span class="hero-badge"><span class="badge-dot"></span>Servicio a Domicilio Las 24 Horas</span>
+            </div>
+            <h1 class="hero-title h-anim" style="--d:.55s">
+                Hamburguesas al Carbón<br>que <span class="hero-red">Enamoran</span><br>a Primera Mordida.
+            </h1>
+            <p class="hero-sub h-anim" style="--d:.8s">
+                Carne 100% asada al carbón, ingredientes frescos y ese sabor ahumado que solo Asador Burgers tiene. Alitas, dogos y especialidades de la casa — todo a un mensaje de distancia.
+            </p>
+            <div class="hero-ctas h-anim" style="--d:1.0s">
+                <a href="https://wa.me/523310069192?text=Hola%20Asador%20Burgers%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" rel="noopener" class="btn-primary">
+                    Ordenar por WhatsApp
+                    <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                </a>
+                <a href="#colecciones" class="btn-secondary">
+                    Ver Menú Completo
+                </a>
+            </div>
+            <div class="hero-stats h-anim" style="--d:1.25s">
+                <div class="hs"><strong>7<span>/7</span></strong><small>Días con Promoción</small></div>
+                <div class="hs-sep"></div>
+                <div class="hs"><strong>24<span>/7</span></strong><small>Servicio a Domicilio</small></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ MARQUEE ═══════ -->
+<div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+        <span>100% Al Carbón</span><span class="mdot"></span>
+        <span>Servicio a Domicilio 24h</span><span class="mdot"></span>
+        <span>Promos Todos los Días</span><span class="mdot"></span>
+        <span>Ingredientes Frescos</span><span class="mdot"></span>
+        <span>Suc. Torres</span><span class="mdot"></span>
+        <span>Alitas Búfalo &amp; BBQ</span><span class="mdot"></span>
+        <span>Pide por WhatsApp</span><span class="mdot"></span>
+        <span>100% Al Carbón</span><span class="mdot"></span>
+        <span>Servicio a Domicilio 24h</span><span class="mdot"></span>
+        <span>Promos Todos los Días</span><span class="mdot"></span>
+        <span>Ingredientes Frescos</span><span class="mdot"></span>
+        <span>Suc. Torres</span><span class="mdot"></span>
+        <span>Alitas Búfalo &amp; BBQ</span><span class="mdot"></span>
+        <span>Pide por WhatsApp</span><span class="mdot"></span>
+    </div>
+</div>
+
+<!-- ═══════ ARTE AL CARBÓN (photo banner) ═══════ -->
+<section id="arte-carbon" class="s-photo">
+    <div class="s-photo-bg"></div>
+    <div class="s-wrap">
+        <div class="photo-banner reveal">
+            <span class="s-label s-label-white s-label-center">Nuestro Secreto</span>
+            <h2 class="s-title s-title-light">El Fuego que le da<br>Sabor a Todo</h2>
+            <p class="s-sub s-sub-light">Cocinamos al carbón porque el sabor ahumado no se puede fingir. Cada corte y cada pieza pasan por la parrilla antes de llegar a tu mesa.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ ESPECIALIDADES ═══════ -->
+<section id="especialidades" class="s-dark">
+    <div class="s-wrap">
+        <div class="s-head reveal">
+            <span class="s-label">Nuestra Especialidad</span>
+            <h2 class="s-title s-title-light">Todo lo que se te<br>Antoje, al Carbón</h2>
+            <p class="s-sub s-sub-light">Dos categorías, un mismo estándar: sabor ahumado, ingredientes frescos y porciones que sí llenan.</p>
+        </div>
+        <div class="espec-grid">
+            <article class="espec-card reveal" style="--delay:.1s">
+                <span class="espec-num">01</span>
+                <div class="espec-icon">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M16 4c1 3.2-2.4 4-2.4 7.2 0 1.6.8 2.4 2.4 2.4s2.4-.8 2.4-2.4c1.6 1.6 2.4 4 2.4 6.4C20.8 22.4 18.4 26 16 26s-4.8-3.6-4.8-8.4c0-3.2 1.6-5.6 3.2-7.2 0 2.4 1.6 3.2 2.4 2.4-.8-2.4-.8-5.6.8-7.2z"/><path d="M6 27h20" stroke-linecap="round"/></svg>
+                </div>
+                <h3>Hamburguesas 100% al Carbón</h3>
+                <p>Chicas, medianas y gigantes. Carne jugosa asada al carbón, armada al momento. Desde la sencilla hasta la nueva Burger Monster de $169.</p>
+                <a href="#colecciones" class="espec-link">Ver todas las hamburguesas <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></a>
+            </article>
+            <article class="espec-card reveal" style="--delay:.25s">
+                <span class="espec-num">02</span>
+                <div class="espec-icon">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M8 12c0-3 2-5 4-5s2 2 3 2 1-2 3-2 4 2 4 5c0 4-3 6-3 10a4 4 0 01-8 0c0-4-3-6-3-10z"/></svg>
+                </div>
+                <h3>Alitas, Dogos &amp; Antojitos</h3>
+                <p>Alitas búfalo y BBQ, dogos con arrachera, papas rellenas y más — perfectos para compartir o para el antojo de medianoche.</p>
+                <a href="#colecciones" class="espec-link">Ver alitas y antojitos <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ PROMOCIONES ═══════ -->
+<section id="promociones" class="s-gray">
+    <div class="s-wrap">
+        <div class="s-head s-head-center reveal">
+            <span class="s-label s-label-center">No Te Las Pierdas</span>
+            <h2 class="s-title">Promociones de<br>Toda la Semana</h2>
+            <p class="s-sub s-sub-center">Cada día tiene su antojo especial. Escríbenos por WhatsApp y aparta la tuya — promociones hasta agotar existencias.</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="ben-card reveal" style="--delay:.05s"><div class="ben-icon">🥩</div><h3>Lunes</h3><p>3x2 en todas las órdenes de arrachera.</p></div>
+            <div class="ben-card reveal" style="--delay:.12s"><div class="ben-icon">🍗</div><h3>Martes</h3><p>1 orden de alitas de 8 pz. GRATIS en compras desde $300.</p></div>
+            <div class="ben-card reveal" style="--delay:.19s"><div class="ben-icon">🔥</div><h3>Miércoles</h3><p>¡Gran promoción 3x2 en el menú!</p></div>
+            <div class="ben-card reveal" style="--delay:.26s"><div class="ben-icon">🍔</div><h3>Jueves</h3><p>3x2 en todos los tamaños de hamburguesas: chicas, medianas y gigantes.</p></div>
+            <div class="ben-card reveal" style="--delay:.33s"><div class="ben-icon">🎁</div><h3>Viernes a Domingo</h3><p>1 orden de alitas de 8 pz. GRATIS en compras desde $300.</p></div>
+            <div class="ben-card reveal" style="--delay:.40s"><div class="ben-icon">🏍️</div><h3>Todos los Días</h3><p>Servicio a domicilio las 24 horas, directo a tu puerta.</p></div>
+        </div>
+        <div class="promo-shots">
+            <figure class="promo-shot reveal" style="--delay:.15s">
+                <img src="img/promo-martes.jpeg" alt="Promoción de martes: 1 orden de alitas de 8 piezas gratis en compra mínima de $300 en Asador Burgers" loading="lazy">
+            </figure>
+            <figure class="promo-shot reveal" style="--delay:.3s">
+                <img src="img/promo-jueves.jpeg" alt="Promoción de jueves: 3x2 en todos los tamaños de hamburguesas en Asador Burgers" loading="lazy">
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ COLECCIONES / MENÚ ═══════ -->
+<section id="colecciones" class="s-white">
+    <div class="s-wrap">
+        <div class="cols-header">
+            <div class="reveal">
+                <span class="s-label">Nuestro Menú</span>
+                <h2 class="s-title">Elige tu Próximo<br>Antojo</h2>
+            </div>
+            <a href="https://wa.me/523310069192?text=Hola%20Asador%20Burgers%2C%20quiero%20ver%20el%20men%C3%BA%20completo%20%F0%9F%94%A5" target="_blank" rel="noopener" class="btn-outline-dark reveal">Ordenar por WhatsApp →</a>
+        </div>
+        <div class="cols-grid">
+
+            <!-- Hamburguesas clásicas -->
+            <article class="col-card reveal" style="--delay:.05s">
+                <div class="col-img">
+                    <span class="col-tag">Desde $69</span>
+                    <img src="img/hero-burgers.jpeg" alt="Hamburguesas al carbón chicas, medianas y gigantes de Asador Burgers">
+                </div>
+                <div class="col-info">
+                    <h3>Hamburguesas Clásicas</h3>
+                    <p>Sencilla, especial 4 ingredientes, hawaiana, arrachera, doble carne o pollo. Chica, mediana o gigante.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/523310069192?text=Hola%2C%20quiero%20ordenar%20una%20hamburguesa%20cl%C3%A1sica%20%F0%9F%94%A5" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ordenar ahora <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Burger Monster -->
+            <article class="col-card reveal" style="--delay:.15s">
+                <div class="col-img">
+                    <span class="col-tag">¡Nueva! $169</span>
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Burger Monster tamaño gigante con doble carne y arrachera de Asador Burgers">
+                </div>
+                <div class="col-info">
+                    <h3>Burger Monster</h3>
+                    <p>Doble carne, 4 ingredientes y arrachera en un pan tamaño gigante. Para los que sí tienen hambre de verdad.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/523310069192?text=Hola%2C%20quiero%20ordenar%20la%20Burger%20Monster%20%F0%9F%94%A5" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ordenar ahora <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Alitas -->
+            <article class="col-card reveal" style="--delay:.25s">
+                <div class="col-img">
+                    <span class="col-tag">Desde $28 c/u</span>
+                    <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=800&q=80" alt="Alitas búfalo y BBQ en orden de 10 piezas de Asador Burgers">
+                </div>
+                <div class="col-info">
+                    <h3>Alitas Búfalo &amp; BBQ</h3>
+                    <p>Órdenes de 10 piezas bañadas en salsa búfalo o BBQ. También disponibles 3 piezas por $75.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/523310069192?text=Hola%2C%20quiero%20ordenar%20una%20orden%20de%20alitas%20%F0%9F%94%A5" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ordenar ahora <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Dogos -->
+            <article class="col-card reveal" style="--delay:.10s">
+                <div class="col-img">
+                    <span class="col-tag">Desde $25</span>
+                    <img src="img/dogos.jpeg" alt="Dogos con arrachera, asada y chistorra de Asador Burgers">
+                </div>
+                <div class="col-info">
+                    <h3>Dogos</h3>
+                    <p>Dogos con arrachera, asada o chistorra, acompañados como se debe.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/523310069192?text=Hola%2C%20quiero%20ordenar%20dogos%20%F0%9F%94%A5" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ordenar ahora <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Especialidades de la casa -->
+            <article class="col-card reveal" style="--delay:.20s">
+                <div class="col-img">
+                    <span class="col-tag">$119</span>
+                    <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80" alt="Papa rellena y especialidades de la casa al carbón de Asador Burgers">
+                </div>
+                <div class="col-info">
+                    <h3>Especialidades de la Casa</h3>
+                    <p>Papa rellena de arrachera, asada, chistorra o mixta (combinada), al gusto.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/523310069192?text=Hola%2C%20quiero%20ordenar%20una%20especialidad%20de%20la%20casa%20%F0%9F%94%A5" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ordenar ahora <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Extras -->
+            <article class="col-card reveal" style="--delay:.30s">
+                <div class="col-img">
+                    <span class="col-tag">Desde $45</span>
+                    <img src="https://images.unsplash.com/photo-1531749668029-2db88e4276c7?auto=format&fit=crop&w=800&q=80" alt="Dedos de queso, boneless y extras de Asador Burgers">
+                </div>
+                <div class="col-info">
+                    <h3>Dedos de Queso &amp; Extras</h3>
+                    <p>Guacamole con totopos, dedos de queso, boneless y tacos de arrachera, asada o chistorra.</p>
+                    <div class="col-foot">
+                        <a href="https://wa.me/523310069192?text=Hola%2C%20quiero%20ordenar%20extras%20%F0%9F%94%A5" target="_blank" rel="noopener" style="font-size:.85rem;font-weight:600;color:inherit;text-decoration:none;display:flex;align-items:center;gap:6px;">Ordenar ahora <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ SERVICIO A DOMICILIO (photo banner) ═══════ -->
+<section id="domicilio-24h" class="s-photo">
+    <div class="s-photo-bg"></div>
+    <div class="s-wrap">
+        <div class="photo-banner reveal">
+            <span class="s-label s-label-white s-label-center">A Domicilio</span>
+            <h2 class="s-title s-title-light">Tu Antojo, en la Puerta<br>de tu Casa</h2>
+            <p class="s-sub s-sub-light">Servicio a domicilio las 24 horas. Pide desde donde estés y te lo llevamos calientito, sin importar la hora.</p>
+            <a href="https://wa.me/523310069192?text=Hola%20Asador%20Burgers%2C%20quiero%20pedir%20a%20domicilio%20%F0%9F%94%A5" target="_blank" rel="noopener" class="btn-wa-big">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                Pedir a Domicilio
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ PROCESO ═══════ -->
+<section id="proceso" class="s-gray">
+    <div class="s-wrap">
+        <div class="s-head s-head-center reveal">
+            <span class="s-label s-label-center">Así de Fácil</span>
+            <h2 class="s-title">Tu Pedido en<br>Cuatro Pasos</h2>
+            <p class="s-sub s-sub-center">Sin apps ni complicaciones. Pedir tu antojo favorito es tan fácil como mandar un mensaje.</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-step reveal" style="--delay:.05s">
+                <div class="step-num"><span>01</span></div>
+                <h3>Elige tu Antojo</h3>
+                <p>Explora el menú: hamburguesas, alitas, dogos y especialidades.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.15s">
+                <div class="step-num"><span>02</span></div>
+                <h3>Ordena por WhatsApp</h3>
+                <p>Escríbenos y arma tu pedido en minutos, sin complicaciones.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.25s">
+                <div class="step-num"><span>03</span></div>
+                <h3>Confirmamos tu Pedido</h3>
+                <p>Te confirmamos el total y el tiempo de entrega al instante.</p>
+            </div>
+            <div class="process-step reveal" style="--delay:.35s">
+                <div class="step-num step-num-red"><span>04</span></div>
+                <h3>¡Recíbelo Calientito!</h3>
+                <p>Servicio a domicilio las 24 horas, directo a tu puerta.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ BENEFICIOS ═══════ -->
+<section id="beneficios" class="s-white">
+    <div class="s-wrap">
+        <div class="s-head reveal">
+            <span class="s-label">¿Por Qué Elegirnos?</span>
+            <h2 class="s-title">El Sabor que<br>se Nota</h2>
+        </div>
+        <div class="benefits-grid">
+            <div class="ben-card reveal" style="--delay:.05s"><div class="ben-icon">🔥</div><h3>Sabor Auténtico al Carbón</h3><p>Carne asada al carbón para un sabor ahumado que no se compara.</p></div>
+            <div class="ben-card reveal" style="--delay:.12s"><div class="ben-icon">🥩</div><h3>Ingredientes Frescos</h3><p>Preparamos cada orden al momento, con ingredientes de calidad.</p></div>
+            <div class="ben-card reveal" style="--delay:.19s"><div class="ben-icon">🎉</div><h3>Promos Todos los Días</h3><p>Lunes a domingo tenemos una promoción distinta esperándote.</p></div>
+            <div class="ben-card reveal" style="--delay:.26s"><div class="ben-icon">🏍️</div><h3>Entrega Rápida</h3><p>Servicio a domicilio las 24 horas, directo a tu puerta.</p></div>
+            <div class="ben-card reveal" style="--delay:.33s"><div class="ben-icon">👨‍🍳</div><h3>Recetas de la Casa</h3><p>Especialidades únicas como la papa rellena y la Burger Monster.</p></div>
+            <div class="ben-card reveal" style="--delay:.40s"><div class="ben-icon">📍</div><h3>Suc. Torres</h3><p>Tu antojo de hamburguesas y alitas, cerca de ti.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ ESTADÍSTICAS ═══════ -->
+<section id="estadisticas" class="s-red s-photo">
+    <div class="s-photo-bg"></div>
+    <div class="s-wrap">
+        <div class="stats-grid">
+            <div class="stat-item reveal" style="--delay:.05s">
+                <div class="stat-val"><strong class="counter" data-target="7">0</strong><span>/7</span></div>
+                <p>Promociones a la semana</p>
+            </div>
+            <div class="stat-item reveal" style="--delay:.25s">
+                <div class="stat-val"><strong class="counter" data-target="24">0</strong><span>h</span></div>
+                <p>Servicio a domicilio</p>
+            </div>
+            <div class="stat-item reveal" style="--delay:.35s">
+                <div class="stat-val"><strong class="counter" data-target="100">0</strong><span>%</span></div>
+                <p>Carne asada al carbón</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ TESTIMONIOS ═══════ -->
+<section id="testimonios" class="s-white">
+    <div class="s-wrap">
+        <div class="s-head s-head-center reveal">
+            <span class="s-label s-label-center">Lo Que Dicen</span>
+            <h2 class="s-title">Clientes que ya<br>Probaron el Antojo</h2>
+        </div>
+        <div class="testi-grid">
+            <article class="testi-card reveal" style="--delay:.05s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"La Burger Monster no es exageración, está gigante y súper jugosa. El sabor al carbón se nota desde el primer bocado."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#FF6A00">A</div>
+                    <div><strong>Cliente frecuente</strong><span>Suc. Torres</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.12s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Las alitas búfalo son mi antojo de cada martes con la promo. Llegan calientitas y a tiempo."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#C0392B">R</div>
+                    <div><strong>Cliente frecuente</strong><span>Suc. Torres</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.19s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Pedir por WhatsApp es súper fácil y rápido. La papa rellena de arrachera es mi favorita, se las recomiendo."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#8B4513">C</div>
+                    <div><strong>Cliente frecuente</strong><span>Suc. Torres</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.26s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"El servicio a domicilio 24 horas me ha salvado más de una madrugada. Siempre buen sabor y buena atención."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#FFC72C">M</div>
+                    <div><strong>Cliente frecuente</strong><span>Suc. Torres</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.33s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Los dogos con chistorra son otro nivel. Ya es mi pedido de cada fin de semana."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#FF6A00">P</div>
+                    <div><strong>Cliente frecuente</strong><span>Suc. Torres</span></div>
+                </div>
+            </article>
+            <article class="testi-card reveal" style="--delay:.40s">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Las promociones de la semana valen mucho la pena, sobre todo el 3x2 de los jueves. 100% recomendado."</blockquote>
+                <div class="testi-author">
+                    <div class="testi-av" style="background:#C0392B">J</div>
+                    <div><strong>Cliente frecuente</strong><span>Suc. Torres</span></div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CTA ═══════ -->
+<section id="cta" class="s-dark s-photo">
+    <div class="s-photo-bg"></div>
+    <div class="s-wrap">
+        <div class="cta-inner reveal">
+            <span class="s-label s-label-white">¿Se te Antojó?</span>
+            <h2 class="s-title s-title-light">Tu Hamburguesa al Carbón<br>Está a un Mensaje de Distancia</h2>
+            <p class="s-sub s-sub-light">Escríbenos por WhatsApp, arma tu pedido y te lo mandamos calientito. Servicio a domicilio las 24 horas.</p>
+            <div class="cta-btns">
+                <a href="https://wa.me/523310069192?text=Hola%20Asador%20Burgers%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" rel="noopener" class="btn-wa-big">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    Chatear por WhatsApp
+                </a>
+                <a href="#colecciones" class="btn-cat-ghost">Ver Menú Completo →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CONTACTO ═══════ -->
+<section id="contacto" class="s-gray">
+    <div class="s-wrap">
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <span class="s-label">Contáctanos</span>
+                <h2 class="s-title">¿Listo para<br>Ordenar?</h2>
+                <p class="s-sub">Nuestro equipo está listo para tomar tu pedido. Escríbenos y te respondemos a la brevedad.</p>
+                <div class="contact-items">
+                    <div class="contact-item"><div class="ci-icon">📱</div><div><strong>WhatsApp</strong><span>+52 33 1006 9192</span></div></div>
+                    <div class="contact-item"><div class="ci-icon">📍</div><div><strong>Ubicación</strong><span>Suc. Torres · Servicio a domicilio</span></div></div>
+                    <div class="contact-item"><div class="ci-icon">🕐</div><div><strong>Horario</strong><span>Abierto las 24 horas</span></div></div>
+                </div>
+            </div>
+            <div class="contact-form-wrap reveal" style="--delay:.2s">
+                <div class="contact-form">
+                    <h3>Solicita tu Pedido</h3>
+                    <p>Llena el formulario y te contactamos en minutos por WhatsApp.</p>
+                    <form id="wa-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre completo</label>
+                                <input type="text" id="name" required placeholder="Ej. Nombre Apellido" autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono (opcional)</label>
+                                <input type="tel" id="phone" placeholder="Ej. 33 1234 5678" autocomplete="tel">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">¿Qué se te antoja?</label>
+                            <select id="interest" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="Hamburguesas">Hamburguesas</option>
+                                <option value="Alitas">Alitas</option>
+                                <option value="Dogos">Dogos</option>
+                                <option value="Especialidades de la casa">Especialidades de la casa</option>
+                                <option value="Combo / Varios">Combo / Varios</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Cuéntanos más (opcional)</label>
+                            <textarea id="message" placeholder="Ej. Quiero una hamburguesa gigante de arrachera..." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn-form-submit">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            Enviar por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="footer">
+    <div class="footer-wrap">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="brand-mark brand-mark-footer">
+                    <svg viewBox="0 0 32 32" class="brand-flame" aria-hidden="true"><defs><linearGradient id="flameGradFooter" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#FF3D00"/><stop offset="55%" stop-color="#FF8A00"/><stop offset="100%" stop-color="#FFD23F"/></linearGradient></defs><path fill="url(#flameGradFooter)" d="M16 2c1 4-3 5-3 9 0 2 1 3 3 3s3-1 3-3c2 2 3 5 3 8 0 6-4 11-9 11S4 25 4 19c0-4 2-7 4-9 0 3 2 4 3 3-1-3-1-7 1-9 1 3 3 3 4-2z"/></svg>
+                    <span class="brand-word">ASADOR <em>BURGERS</em></span>
+                </div>
+                <p>Hamburguesas 100% al carbón, alitas, dogos y antojitos con servicio a domicilio las 24 horas. El sabor que se nota desde la primera mordida.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Menú</h4>
+                <ul>
+                    <li><a href="#colecciones">Hamburguesas</a></li>
+                    <li><a href="#colecciones">Alitas &amp; Dogos</a></li>
+                    <li><a href="#colecciones">Especialidades</a></li>
+                    <li><a href="https://wa.me/523310069192" target="_blank" rel="noopener">Ordenar por WhatsApp</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#promociones">Promociones</a></li>
+                    <li><a href="#beneficios">¿Por qué Elegirnos?</a></li>
+                    <li><a href="#testimonios">Reseñas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="https://wa.me/523310069192" target="_blank" rel="noopener">WhatsApp Directo</a></li>
+                    <li><span>Suc. Torres</span></li>
+                    <li><span>Servicio a domicilio</span></li>
+                    <li><span>Abierto las 24 horas</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Asador Burgers · Todos los derechos reservados.</p>
+            <p>Suc. Torres · Servicio a Domicilio 24h</p>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/523310069192?text=Hola%20Asador%20Burgers%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" rel="noopener" class="wa-float" aria-label="Contactar por WhatsApp">
+    <span class="wa-tip">¡Escríbenos!</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script src="app.js"></script>
+</body>
+</html>
